@@ -2,11 +2,10 @@
   "schemaVersion": 1,
   "name": "seedance-creative-director",
   "displayName": "Seedance 创意导演",
-  "version": "0.1.26",
+  "version": "0.1.27",
   "description": "从参考图片、简略脚本和已有提示词中共创中文 Seedance 提示词，梳理剧情因果、动作连续性与镜头表达。",
   "author": "xiaoliangliang",
   "icon": "icon.png",
-  "darkIcon": "icon-dark.png",
   "category": "Studio",
   "exampleQueries": [
     "根据我提供的图片和简略脚本，共创中文 Seedance 视频提示词。",
