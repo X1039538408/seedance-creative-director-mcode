@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "seedance-creative-director",
-  "version": "0.1.27",
+  "version": "0.1.28",
   "description": "从参考图片、简略脚本和已有提示词中共创中文 Seedance 提示词，梳理剧情因果、动作连续性与镜头表达。",
   "author": {
     "name": "xiaoliangliang"
